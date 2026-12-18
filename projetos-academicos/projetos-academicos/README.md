@@ -1,26 +1,22 @@
-# Projetos Acadêmicos em Python
+## 💰 Sistema de Cobrança de Copiadora
 
-Esta pasta reúne projetos desenvolvidos durante minha graduação em Tecnologia em Ciência de Dados.
+Projeto acadêmico desenvolvido em Python para simular o sistema de cobrança de uma copiadora.
 
-## 🛒 App de Vendas com Desconto
+### Funcionalidades
 
-Aplicação que calcula descontos progressivos conforme o valor total de uma compra.
+- Seleção do tipo de serviço.
+- Cálculo do valor conforme a quantidade de páginas.
+- Aplicação de descontos progressivos.
+- Inclusão de serviços adicionais.
+- Validação de entradas inválidas.
+- Exibição do resumo do pedido e valor final.
 
-### Conceitos aplicados
-- Variáveis
-- Entrada de dados
-- Estruturas condicionais
+### Conceitos Aplicados
+
+- Funções (`def`)
+- Estruturas condicionais (`if`, `elif`, `else`)
+- Laços de repetição (`while`)
+- Tratamento de exceções (`try/except`)
+- Validação de dados
 - Operações matemáticas
-- Porcentagens
-
-## 🍧 Loja de Açaí e Cupuaçu
-
-Sistema de pedidos que permite selecionar produtos e tamanhos, calcular preços e acumular o valor total da compra.
-
-### Conceitos aplicados
-- Estruturas condicionais aninhadas
-- Laço de repetição while
-- Validação de entradas
-- Comandos break e continue
-- Acumuladores
-- Formatação de valores monetários
+- Formatação de valores com f-strings
